@@ -8,7 +8,7 @@ Le site est en ligne sur [noclone-fawn.vercel.app](https://noclone-fawn.vercel.a
 
 ## Les variables de Supabase
 
-Le site a besoin de deux valeurs publiques pour parler à Supabase : l'adresse du projet (`NEXT_PUBLIC_SUPABASE_URL`) et la clé publishable (`NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`). Next.js les écrit dans le code au moment du build. Sur Vercel, elles viennent du fichier `.env.production`, à la racine du dépôt. Ce fichier ne contient que des valeurs publiques, jamais de clé secrète. Si on change un jour de projet Supabase, il faut donc le modifier en même temps que `.env.example`.
+Le site a besoin de deux valeurs publiques pour parler à Supabase : l'adresse du projet (`NEXT_PUBLIC_SUPABASE_URL`) et la clé publishable (`NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`). Next.js les écrit dans le code au moment du build. Elles sont dans deux fichiers à la racine du dépôt : `.env`, utilisé partout, et `.env.production`, lu au build sur Vercel. Ces fichiers ne contiennent que des valeurs publiques, jamais de clé secrète. Si on change un jour de projet Supabase, il faut donc modifier les deux.
 
 ## Les sites autorisés
 
