@@ -6,6 +6,7 @@ Ce Wiki compile ce que nous apprenons sur WebAuthn (passkeys) et l'API QRNG de l
 
 - [WebAuthn et passkeys](WebAuthn-et-passkeys) : ce que nous avons appris (T04)
 - [Mise en ligne](Mise-en-ligne) : publication sur Vercel, variables et sites autorisés (T25)
+- [Bêta et mode démonstration](Bêta-et-mode-démonstration) : une minute pour un jour, et le contenu de la bêta (T19)
 
 ## Liens utiles
 
