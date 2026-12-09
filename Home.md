@@ -6,3 +6,16 @@ Ce Wiki compile ce que nous apprenons sur WebAuthn (passkeys) et l'API QRNG de l
 
 - [WebAuthn et passkeys](WebAuthn-et-passkeys) : ce que nous avons appris (T04)
 - [Mise en ligne](Mise-en-ligne) : publication sur Vercel, variables et sites autorisés (T25)
+
+## Liens utiles
+
+- [Site de Noclone](https://noclone-fawn.vercel.app) : la version en ligne, mise à jour à chaque fusion dans `main`
+- [README du dépôt](https://github.com/Cravilly-Olwen/noclone#readme) : présentation du projet, équipe et lancement en local
+- [Tableau des tâches](https://github.com/users/Jerem-ctrl/projects/2) : les 34 tâches du plan avec leur responsable, leur phase et leur échéance
+
+## Comment écrire dans le Wiki
+
+1. On crée une page par sujet.
+2. En haut de la page, on indique la tâche concernée, par exemple T25.
+3. On y note ce qu'on a appris, les difficultés rencontrées et les décisions prises.
+4. On ajoute un lien vers la nouvelle page dans la liste « Pages » ci-dessus.
