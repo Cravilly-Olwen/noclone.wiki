@@ -4,7 +4,7 @@ Comment le site de Noclone est publié, et ce qu'il faut savoir avant d'y touche
 
 ## Où est le site ?
 
-Le site est en ligne sur [noclone-fawn.vercel.app](https://noclone-fawn.vercel.app). Le projet Vercel est sur le compte d'Olwen, et il est relié au dépôt GitHub : à chaque fusion dans `main`, il reconstruit le site et met la production à jour tout seul, sans aucune commande à lancer. Pour chaque pull request, il crée aussi une prévisualisation, avec sa propre adresse, qu'on retrouve dans les vérifications de la PR. Ces prévisualisations peuvent demander de se connecter à Vercel avant de s'afficher.
+Le site est en ligne sur [noclone-fawn.vercel.app](https://noclone-fawn.vercel.app). Le projet Vercel est sur le compte de Jeremy, qui l'a repris d'Olwen le 9 décembre 2026, et il est relié au dépôt GitHub : à chaque fusion dans `main`, il reconstruit le site et met la production à jour tout seul, sans aucune commande à lancer. Pour chaque pull request, il crée aussi une prévisualisation, avec sa propre adresse, qu'on retrouve dans les vérifications de la PR. Ces prévisualisations peuvent demander de se connecter à Vercel avant de s'afficher.
 
 ## Les variables de Supabase
 
@@ -19,3 +19,7 @@ La fonction Edge `passkeys` refuse les requêtes qui viennent d'un site qu'elle 
 Une passkey est liée au domaine du site où elle a été créée. Une passkey créée sur `localhost` ne marche donc pas sur `noclone-fawn.vercel.app`, et c'est justement ce qui la protège contre les faux sites.
 
 Noclone exige aussi que l'appareil vérifie la personne, avec un PIN, l'empreinte ou le visage. Une clé de sécurité sans PIN ne peut pas faire cette vérification, et elle est donc refusée. Il suffit de lui définir un PIN pour qu'elle soit acceptée.
+
+## La clé de l'API de l'ANU
+
+Le billet quantique utilise une clé secrète, `ANU_QRNG_API_KEY`, qui n'est jamais dans le dépôt. En local, elle va dans `.env.local`. En ligne, elle est dans les variables d'environnement du projet Vercel, avec le type Secret : sa valeur ne peut plus être relue après l'enregistrement. Seul Jeremy, propriétaire du projet Vercel, peut l'ajouter ou la changer. Une variable ajoutée ou modifiée ne s'applique qu'aux nouveaux déploiements : il faut donc redéployer le site après l'avoir changée. Sans cette clé, le site fonctionne quand même, avec le générateur de secours.
