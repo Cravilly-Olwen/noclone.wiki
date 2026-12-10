@@ -1,6 +1,6 @@
 # WebAuthn et passkeys
 
-Ce qu'on a appris sur les passkeys, la technologie explorée par Noclone, et comment on les utilise dans le site (T04).
+Ce qu'on a appris sur les passkeys, la technologie explorée par Noclone, et comment on les utilise dans le site (T04 et T06).
 
 ## C'est quoi ?
 
@@ -62,9 +62,26 @@ La clé privée sert à prouver qui on est, en signant. La clé publique sert se
 - **Les données de WebAuthn sont binaires.** Sans SimpleWebAuthn, il aurait fallu convertir chaque champ entre ArrayBuffer et base64url.
 - **Les passkeys proposées par Supabase** cachent la cérémonie WebAuthn et sont encore expérimentales. On a donc écrit la fonction Edge `passkeys` de A à Z, pour comprendre et pouvoir expliquer chaque étape.
 
+## La preuve de concept (T06)
+
+L'inscription et la connexion par passkey sont la première fonctionnalité de bout en bout du site ([T06](https://github.com/Cravilly-Olwen/noclone/issues/6), [PR #32](https://github.com/Cravilly-Olwen/noclone/pull/32)). Un premier prototype en HTML et JavaScript reste dans le dossier `archive` du dépôt.
+
+- La page `app/(auth)/inscription/page.tsx` demande le prénom, le nom et le courriel, puis fait créer la passkey par l'appareil. Une fois la passkey vérifiée, la fonction Edge crée le compte, la fiche client et les comptes de démonstration, et le client arrive directement dans son espace.
+- Un courriel déjà utilisé est refusé avant que l'appareil s'ouvre, grâce à la fonction SQL `courriel_existe`, que seule la fonction Edge peut appeler.
+- La page `app/(auth)/connexion/page.tsx` fait signer un défi sans demander de courriel. Elle ramène ensuite à la page demandée avant la connexion, sinon à l'accueil de l'espace client.
+- `lib/webauthn.ts` regroupe les appels à SimpleWebAuthn et à la fonction Edge `passkeys`, et les pages n'ont jamais à manipuler WebAuthn elles-mêmes.
+- Le plan présentait la vérification côté serveur comme une évolution. La preuve de concept la fait déjà, dans la fonction Edge `passkeys`.
+- Pendant la vérification, on a supprimé un détour. Après l'inscription, le client passait d'abord par la page de connexion, qui le renvoyait aussitôt vers son espace. Il y arrive maintenant directement ([PR #74](https://github.com/Cravilly-Olwen/noclone/pull/74)).
+
 ## Vérification
 
-La preuve de concept de [T06](https://github.com/Cravilly-Olwen/noclone/issues/6) a d'abord mis ces étapes en pratique. Le 9 décembre 2026, sur le site en ligne, on a créé puis utilisé une passkey sur ordinateur et sur téléphone. On s'est inscrit, déconnecté, puis reconnecté sans saisir de courriel.
+Le plan demandait de tester les passkeys dans Chrome, Firefox et Safari dès la preuve de concept. Le 9 décembre 2026, sur le site en ligne, on a donc ouvert un compte, on s'est déconnecté, puis on s'est reconnecté sans saisir de courriel.
+
+- Dans Chrome sous Ubuntu, avec une Nitrokey protégée par un NIP.
+- Dans Firefox sous Ubuntu, avec la même Nitrokey. La passkey créée dans Chrome y fonctionne aussi, car elle est liée au site et non au navigateur.
+- Dans Safari sur iPhone, avec Face ID.
+
+On a aussi vérifié trois cas d'erreur. Une fenêtre de passkey annulée affiche « Opération annulée. Réessayez. », un courriel déjà utilisé est refusé avant que l'appareil s'ouvre, et une page de l'espace client ouverte sans session renvoie vers la connexion, qui y ramène ensuite. Un test automatique a refait ces parcours sur le site en ligne, avec l'authentificateur virtuel de Chromium.
 
 ## Pour essayer
 
