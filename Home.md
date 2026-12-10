@@ -9,6 +9,7 @@ Ce Wiki compile ce que nous apprenons sur WebAuthn (passkeys) et l'API QRNG de l
 - [Hasard quantique](Hasard-quantique) : l'API QRNG de l'ANU et son générateur de secours (T05)
 - [Preuve de concept par passkey](WebAuthn-et-passkeys#la-preuve-de-concept-t06) : l'inscription et la connexion de bout en bout (T06)
 - [Passkeys, SMS et TOTP](Passkeys,-SMS-et-TOTP) : comparaison des trois méthodes, base de la vidéo (T07)
+- [Arnaques et parcours de protection](Arnaques-et-parcours-de-protection) : les arnaques visées, racontées avec le persona Marc, et le parcours qui protège le client (T09)
 - [Billet quantique](Billet-quantique) : le démonstrateur, sa logique et ses difficultés (T18)
 - [Bêta et mode démonstration](Bêta-et-mode-démonstration) : une minute pour un jour, et le contenu de la bêta (T19)
 - [Mise en ligne](Mise-en-ligne) : publication sur Vercel, variables et sites autorisés (T25)
