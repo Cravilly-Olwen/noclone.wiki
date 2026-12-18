@@ -12,6 +12,7 @@ Ce Wiki compile ce que nous apprenons sur WebAuthn (passkeys) et l'API QRNG de l
 - [Fiche d'analyse et persona](https://github.com/Cravilly-Olwen/noclone/blob/main/docs/conception/8web101-fiche-analyse-persona-noclone.pdf) : objectifs, persona, besoins et contraintes (T08)
 - [Arnaques et parcours de protection](Arnaques-et-parcours-de-protection) : les arnaques visées, racontées avec le persona Marc, et le parcours qui protège le client (T09)
 - [Maquettes fil de fer](https://github.com/Cravilly-Olwen/noclone/blob/main/docs/conception/8web101-maquettes-fil-de-fer-noclone.pdf) : les écrans principaux en basse fidélité, l'arborescence du site et les écarts avec le site livré (T10)
+- [Base de données](https://github.com/Cravilly-Olwen/noclone/blob/main/docs/supabase/base-de-donnees.md) : le modèle des données, les règles d'accès, les délais et les plafonds (T11)
 - [Billet quantique](Billet-quantique) : le démonstrateur, sa logique et ses difficultés (T18)
 - [Bêta et mode démonstration](Bêta-et-mode-démonstration) : une minute pour un jour, et le contenu de la bêta (T19)
 - [Mise en ligne](Mise-en-ligne) : publication sur Vercel, variables et sites autorisés (T25)
