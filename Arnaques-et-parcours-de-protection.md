@@ -83,7 +83,7 @@ Les scénarios suivent Marc, le persona de la [fiche d'analyse](https://github.c
 2. Sous la contrainte, il le tape à la place de son code habituel, sans geste suspect.
 3. Un faux compte presque vide s'ouvre, identique en apparence au vrai.
 
-**Où le voir.** L'accueil public présente ce parcours, mais le code de détresse n'est pas encore construit (T17).
+**Où le voir.** On active le code de détresse sur la page Sécurité de l'espace client (T17).
 
 ## Le faux billet
 
@@ -106,8 +106,8 @@ La fiche d'analyse prévoit deux mesures auprès de testeurs extérieurs au proj
 
 ## Ce qui reste à faire
 
-- Le code de détresse (T17), présenté sur l'accueil public mais pas encore construit.
-- En bonus, l'ange gardien (T32), pour que la conjointe de Marc approuve les virements inhabituels, et le journal d'accès (T33), pour savoir qui a consulté son dossier.
+- En bonus, Quittes (T21), pour que les dépenses entre amis checkés se règlent d'elles-mêmes, sans virement ni relance.
+- En bonus, le journal d'accès (T33), pour savoir qui a consulté son dossier.
 
 ## Vérification
 
