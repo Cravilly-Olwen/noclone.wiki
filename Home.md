@@ -15,6 +15,7 @@ Ce Wiki compile ce que nous apprenons sur WebAuthn (passkeys) et l'API QRNG de l
 - [Base de données](https://github.com/Cravilly-Olwen/noclone/blob/main/docs/supabase/base-de-donnees.md) : le modèle des données, les règles d'accès, les délais et les plafonds (T11)
 - [Charte graphique](https://github.com/Cravilly-Olwen/noclone/blob/main/docs/conception/8web101-charte-graphique-noclone.pdf) et [prototype interactif](https://github.com/Cravilly-Olwen/noclone/blob/main/docs/conception/8web101-prototype-interactif-noclone.pdf), la charte du site livré et le premier prototype (T12)
 - [Tableau de bord et historique](Tableau-de-bord-et-historique), l'accueil, l'historique de chaque compte et ses filtres (T13)
+- [Virements et délai de sécurité](Virements-et-délai-de-sécurité), les virements, les demandes d'argent et leur confirmation par passkey (T14)
 - [Billet quantique](Billet-quantique) : le démonstrateur, sa logique et ses difficultés (T18)
 - [Bêta et mode démonstration](Bêta-et-mode-démonstration) : une minute pour un jour, et le contenu de la bêta (T19)
 - [Mise en ligne](Mise-en-ligne) : publication sur Vercel, variables et sites autorisés (T25)
