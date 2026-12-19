@@ -14,7 +14,7 @@ Comme la règle était déjà en place, on n'a pas touché au SQL la veille de l
 
 ## Comment revenir aux vrais délais ?
 
-Il suffirait d'une nouvelle migration qui remplace `interval '1 minute'` par `interval '1 day'`, puis de retirer le bandeau. Le coffre doit suivre la même règle que les virements.
+Il suffirait d'une nouvelle migration qui remplace `interval '1 minute'` par `interval '1 day'`, puis de retirer le bandeau. Le coffre suit la même règle que les virements, dans `demander_retrait_coffre`.
 
 ## La bêta
 

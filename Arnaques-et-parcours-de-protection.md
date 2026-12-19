@@ -72,7 +72,7 @@ Les scénarios suivent Marc, le persona de la [fiche d'analyse](https://github.c
 2. Un retrait du coffre ne se fait qu'après plusieurs jours, et Marc est prévenu dès la demande.
 3. Il a le temps d'annuler la demande et de reprendre la main sur son compte.
 
-**Où le voir.** L'accueil public présente ce parcours, mais le coffre n'est pas encore construit (T16).
+**Où le voir.** La page Coffres de l'espace client, ouverte depuis l'accueil (T16).
 
 ## La contrainte
 
@@ -106,7 +106,7 @@ La fiche d'analyse prévoit deux mesures auprès de testeurs extérieurs au proj
 
 ## Ce qui reste à faire
 
-- Le coffre à retardement (T16) et le code de détresse (T17), présentés sur l'accueil public mais pas encore construits.
+- Le code de détresse (T17), présenté sur l'accueil public mais pas encore construit.
 - En bonus, l'ange gardien (T32), pour que la conjointe de Marc approuve les virements inhabituels, et le journal d'accès (T33), pour savoir qui a consulté son dossier.
 
 ## Vérification

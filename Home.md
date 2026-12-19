@@ -17,6 +17,7 @@ Ce Wiki compile ce que nous apprenons sur WebAuthn (passkeys) et l'API QRNG de l
 - [Tableau de bord et historique](Tableau-de-bord-et-historique), l'accueil, l'historique de chaque compte et ses filtres (T13)
 - [Virements et délai de sécurité](Virements-et-délai-de-sécurité), les virements, les demandes d'argent et leur confirmation par passkey (T14)
 - [Connexion, confirmations et Check](Connexion-confirmations-et-Check), la connexion par passkey, les confirmations des opérations sensibles, le Check et la récupération (T15)
+- [Coffre à retardement](Coffre-à-retardement), les coffres d'épargne, le retrait confirmé par passkey et son délai annulable (T16)
 - [Billet quantique](Billet-quantique) : le démonstrateur, sa logique et ses difficultés (T18)
 - [Bêta et mode démonstration](Bêta-et-mode-démonstration) : une minute pour un jour, et le contenu de la bêta (T19)
 - [Mise en ligne](Mise-en-ligne) : publication sur Vercel, variables et sites autorisés (T25)
