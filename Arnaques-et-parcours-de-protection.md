@@ -106,7 +106,7 @@ La fiche d'analyse prévoit deux mesures auprès de testeurs extérieurs au proj
 
 ## Ce qui reste à faire
 
-- En bonus, Quittes (T21), pour que les dépenses entre amis checkés se règlent d'elles-mêmes, sans virement ni relance.
+- En bonus, la suite de [Quittes](Quittes) (T21), qui existe maintenant en version minimale. Il reste la fréquence choisie à deux, le règlement automatique à l'échéance, la contestation sous 24 heures, la limite fixée au Check et la détection des amis proches par Bluetooth.
 - En bonus, le journal d'accès (T33), pour savoir qui a consulté son dossier.
 
 ## Vérification

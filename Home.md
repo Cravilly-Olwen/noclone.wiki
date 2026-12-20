@@ -22,6 +22,7 @@ Ce Wiki compile ce que nous apprenons sur WebAuthn (passkeys) et l'API QRNG de l
 - [Billet quantique](Billet-quantique) : le démonstrateur, sa logique et ses difficultés (T18)
 - [Bêta et mode démonstration](Bêta-et-mode-démonstration) : une minute pour un jour, et le contenu de la bêta (T19)
 - [Tests et accessibilité](Tests-et-accessibilité), les tests automatiques, Lighthouse, le clavier, le zoom et le test d'utilisabilité (T20)
+- [Quittes](Quittes), les dépenses entre amis validées par passkey et le règlement de la différence (T21)
 - [Mise en ligne](Mise-en-ligne) : publication sur Vercel, variables et sites autorisés (T25)
 
 
