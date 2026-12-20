@@ -27,6 +27,7 @@ Le billet est tiré avec la route `/api/qrng` de la page [Hasard quantique](Hasa
 - Les images et les polices sont hébergées dans le projet, et la page n'appelle aucun autre site.
 - Avec le mouvement réduit, chaque section s'affiche directement dans son état final, et la démo se joue entièrement au clavier.
 - La page est mise en avant sur l'accueil, par une section et une ligne dans la liste des protections, et dans le menu public.
+- Depuis le style final du site du 18 décembre (T12), les boutons de la page reprennent le bouton commun rouge, avec un seul bouton plein à la fois. Dans la démonstration, les étapes de côté passent leurs boutons en contour. Ses rouges pleins passent par les variables du site, et seules quelques teintes transparentes du même rouge, dans le guillochage du billet et ses halos, sont encore écrites en valeur. Le halo des textes reste propre à cette page, alors qu'il a été retiré du reste du site.
 
 ## Les difficultés rencontrées
 
@@ -37,3 +38,7 @@ Le billet est tiré avec la route `/api/qrng` de la page [Hasard quantique](Hasa
 ## Vérification
 
 Le 9 décembre 2026, on a joué des parties complètes sur le site en ligne, sur ordinateur et sur iPhone, avec le hasard de l'ANU. On a aussi testé la page dans un navigateur sans interface, à 1 440 et à 390 pixels de large, en mouvement réduit au clavier, et dans WebKit avec l'émulation d'un iPhone.
+
+Depuis, `tests/billet.spec.ts` joue une partie complète sur ordinateur et dans WebKit avec l'émulation d'un iPhone. On émet un billet et on vérifie que la source du hasard s'affiche, « Hasard quantique de l'ANU » ou « Générateur de secours ». On copie le billet, on le fait vérifier et on lit l'un des deux verdicts, « Faux démasqué. » ou « Le faux est passé. ». On rejoue ensuite, et la démonstration repart de la première étape. Aucune erreur n'apparaît dans la console pendant la partie. Sur ordinateur, le test vérifie aussi que `/api/qrng?nombre=16` renvoie 16 octets et une source `anu` ou `secours`, avec `Cache-Control` à `no-store` et sans jamais montrer la clé de l'ANU, et que `nombre=0`, `65` et `abc` sont refusés avec un statut 400.
+
+Avec ce test, les 93 tests de la suite passent sur le site en ligne, où le hasard est venu de l'ANU. Lighthouse donne 100 en accessibilité et 100 en bonnes pratiques sur `/billet-quantique`, sur ordinateur comme sur mobile.
