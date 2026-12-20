@@ -24,7 +24,7 @@ Ce Wiki compile ce que nous apprenons sur WebAuthn (passkeys) et l'API QRNG de l
 - [Tests et accessibilité](Tests-et-accessibilité), les tests automatiques, Lighthouse, le clavier, le zoom et le test d'utilisabilité (T20)
 - [Quittes](Quittes), les dépenses entre amis validées par passkey et le règlement de la différence (T21)
 - [Scénario de démonstration](Scénario-de-démonstration) et [journal des commits clés](Journal-des-commits-clés), le tour complet du site et les moments qui ont compté (T22)
-- Vidéo de présentation, la vidéo de 10 minutes en trois parties, [jointe à la version 1.0.0](https://github.com/Cravilly-Olwen/noclone/releases/tag/v1.0.0), produite par les scripts de docs/video (T23)
+- Vidéo de présentation, la vidéo de 10 minutes 39 secondes en trois parties, [jointe à la version 1.0.0](https://github.com/Cravilly-Olwen/noclone/releases/tag/v1.0.0), produite par les scripts de docs/video (T23)
 - [Mise en ligne](Mise-en-ligne) : publication sur Vercel, variables et sites autorisés (T25)
 
 
