@@ -25,6 +25,7 @@ Ce Wiki compile ce que nous apprenons sur WebAuthn (passkeys) et l'API QRNG de l
 - [Quittes](Quittes), les dépenses entre amis validées par passkey et le règlement de la différence (T21)
 - [Scénario de démonstration](Scénario-de-démonstration) et [journal des commits clés](Journal-des-commits-clés), le tour complet du site et les moments qui ont compté (T22)
 - Vidéo de présentation, la vidéo de 10 minutes 39 secondes en trois parties, [jointe à la version 1.0.0](https://github.com/Cravilly-Olwen/noclone/releases/tag/v1.0.0), produite par les scripts de docs/video (T23)
+- Affiche du projet, au format Lettre avec les codes QR du site, du code et de la vidéo, [en PDF sur main](https://github.com/Cravilly-Olwen/noclone/blob/main/docs/8web101-affiche-noclone.pdf) (T24)
 - [Mise en ligne](Mise-en-ligne) : publication sur Vercel, variables et sites autorisés (T25)
 
 
