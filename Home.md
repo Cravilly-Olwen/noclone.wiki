@@ -23,6 +23,7 @@ Ce Wiki compile ce que nous apprenons sur WebAuthn (passkeys) et l'API QRNG de l
 - [Bêta et mode démonstration](Bêta-et-mode-démonstration) : une minute pour un jour, et le contenu de la bêta (T19)
 - [Tests et accessibilité](Tests-et-accessibilité), les tests automatiques, Lighthouse, le clavier, le zoom et le test d'utilisabilité (T20)
 - [Quittes](Quittes), les dépenses entre amis validées par passkey et le règlement de la différence (T21)
+- [Scénario de démonstration](Scénario-de-démonstration) et [journal des commits clés](Journal-des-commits-clés), le tour complet du site et les moments qui ont compté (T22)
 - [Mise en ligne](Mise-en-ligne) : publication sur Vercel, variables et sites autorisés (T25)
 
 
